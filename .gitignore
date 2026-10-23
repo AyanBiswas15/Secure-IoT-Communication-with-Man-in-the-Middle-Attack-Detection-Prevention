@@ -1,0 +1,11 @@
+*.key
+*.pem
+*.crt
+*.db
+*.db-journal
+pki/
+__pycache__/
+.venv/
+.pytest_cache/
+data/*
+!data/.gitkeep
